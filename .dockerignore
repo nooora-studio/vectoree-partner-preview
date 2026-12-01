@@ -1,0 +1,9 @@
+.git
+.gitignore
+.vectoree
+.env
+.env.*
+Dockerfile
+docker-compose.yml
+.dockerignore
+nginx

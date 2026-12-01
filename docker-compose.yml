@@ -1,0 +1,10 @@
+# Vectoree hosting reads this file from the linked GitHub repository.
+# Platform compose policy: no published ports, no host bind mounts, no container_name.
+
+services:
+  app:
+    restart: unless-stopped
+    build:
+      context: .
+    expose:
+      - "80"
